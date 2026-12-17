@@ -1,0 +1,21 @@
+# Environment
+.env
+.env.local
+
+# Python / uv
+backend/.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+backend/data/
+
+# Node / Vite
+frontend/node_modules/
+frontend/dist/
+frontend/*.tsbuildinfo
+.vite/
+
+# SQLite runtime files
+*.db
+*.db-shm
+*.db-wal

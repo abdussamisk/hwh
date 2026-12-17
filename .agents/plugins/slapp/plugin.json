@@ -1,0 +1,12 @@
+{
+  "name": "slapp",
+  "displayName": "SLAPP Incident & Risk Intelligence",
+  "description": "Connects Antigravity to SLAPP via slapp-mcp for deterministic pre-deploy risk checks, blast-radius inspection, and selective incident triage.",
+  "version": "0.1.0",
+  "disabled": false,
+  "suggestedPrompts": [
+    "List open high-risk SLAPP incidents and their top correlated changes",
+    "Check pre-deploy risk for a service change before releasing",
+    "Inspect downstream blast radius and root-cause evidence for an incident"
+  ]
+}

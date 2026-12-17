@@ -1,0 +1,12 @@
+{
+  "mcpServers": {
+    "slapp-mcp": {
+      "command": "uv",
+      "args": ["run", "--project", "backend", "python", "mcp/server.py"],
+      "env": {
+        "SLAPP_API_URL": "http://127.0.0.1:8000/api/v1",
+        "SLAPP_DB_PATH": "backend/data/slapp.db"
+      }
+    }
+  }
+}
