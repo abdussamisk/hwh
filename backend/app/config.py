@@ -3,6 +3,7 @@
 from __future__ import annotations
 
 from functools import lru_cache
+import os
 from pathlib import Path
 
 from pydantic import AliasChoices, Field
@@ -179,6 +180,8 @@ class Settings(BaseSettings):
 
     @property
     def resolved_db_path(self) -> Path:
+        if self.db_path == "backend/data/slapp.db" and os.environ.get("VERCEL"):
+            return Path("/tmp/slapp.db")
         path = Path(self.db_path)
         if not path.is_absolute():
             path = PROJECT_ROOT / path
